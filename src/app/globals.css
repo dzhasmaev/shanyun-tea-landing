@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --gold: #c99a5b;
+  --gold-light: #f0c987;
+  --navy: #03111f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(50, 97, 105, 0.22), transparent 32rem),
+    linear-gradient(180deg, #03111f 0%, #061827 45%, #020b13 100%);
+  color: #f8efe0;
+  font-family: var(--font-manrope), sans-serif;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(201, 154, 91, 0.32);
+  color: #fff7e9;
+}
+
+.section-shell {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.gold-divider::before,
+.gold-divider::after {
+  content: "";
+  display: inline-block;
+  width: 34px;
+  height: 1px;
+  margin: 0 12px 6px;
+  background: linear-gradient(90deg, transparent, rgba(201, 154, 91, 0.9), transparent);
+}
+
+.asset-fallback {
+  background:
+    linear-gradient(135deg, rgba(201, 154, 91, 0.14), transparent 34%),
+    radial-gradient(circle at 70% 20%, rgba(240, 201, 135, 0.12), transparent 28%),
+    #061827;
+}
+
+@media (max-width: 640px) {
+  .section-shell {
+    width: min(100% - 28px, 1180px);
+  }
+}

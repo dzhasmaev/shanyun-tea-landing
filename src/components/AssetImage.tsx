@@ -4,6 +4,7 @@
 
 import { useState } from "react";
 import { cn } from "@/lib/cn";
+import { assetPath } from "@/lib/assetPath";
 
 type AssetImageProps = {
   src: string;
@@ -37,7 +38,7 @@ export default function AssetImage({
 
   return (
     <img
-      src={src}
+      src={assetPath(src)}
       alt={alt}
       className={cn("h-full w-full object-cover", className, imgClassName)}
       onError={() => setFailed(true)}

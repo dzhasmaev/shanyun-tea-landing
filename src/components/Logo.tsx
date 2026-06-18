@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
+import { assetPath } from "@/lib/assetPath";
 
 export default function Logo() {
   return (
     <Link href="/" className="group flex items-center gap-3" aria-label="Shanyun Tea">
       <Image
-        src="/images/logo.svg"
+        src={assetPath("/images/logo.svg")}
         alt=""
         width={70}
         height={40}

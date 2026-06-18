@@ -3,6 +3,7 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { assetPath } from "@/lib/assetPath";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 34 },
@@ -18,13 +19,13 @@ export default function Hero() {
         muted
         loop
         playsInline
-        poster="/images/hero-poster.jpg"
+        poster={assetPath("/images/hero-poster.jpg")}
         initial={{ opacity: 0, scale: 1.025 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
       >
-        <source src="/videos/tea-pour.webm" type="video/webm" />
-        <source src="/videos/tea-pour.mp4" type="video/mp4" />
+        <source src={assetPath("/videos/tea-pour.webm")} type="video/webm" />
+        <source src={assetPath("/videos/tea-pour.mp4")} type="video/mp4" />
       </motion.video>
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(3,17,31,0.94)_0%,rgba(3,17,31,0.72)_42%,rgba(3,17,31,0.2)_76%),linear-gradient(180deg,rgba(3,17,31,0.22),rgba(3,17,31,0.82))]" />
       <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-navy to-transparent" />
